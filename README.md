@@ -6,7 +6,7 @@ Rebuilt by Zyberlane from the Skydrone design as an independent concept project.
 
 **Live:** https://skydrone-website-zyberlane.vercel.app
 
-![Home page](screenshot-hero.png)
+![Home page](1-screenshot-hero.png)
 
 ## Credits
 
